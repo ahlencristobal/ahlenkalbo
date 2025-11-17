@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NBA Hub - Live Scores, News, and Standings</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background-color: #f4f4f4; color: #333; }
+        header { background-color: #1a477a; color: white; padding: 20px; text-align: center; }
+        nav { background-color: #0077b6; padding: 10px 0; text-align: center; }
+        nav a { color: white; text-decoration: none; padding: 10px 20px; display: inline-block; }
+        nav a:hover { background-color: #0096c7; }
+        .container { width: 90%; margin: 20px auto; display: flex; flex-wrap: wrap; gap: 20px; }
+        .section { background-color: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); flex: 1 1 300px; }
+        .full-width { flex: 1 1 100%; }
+        h2 { color: #1a477a; border-bottom: 2px solid #0077b6; padding-bottom: 5px; }
+        table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+        th, td { padding: 10px; text-align: left; border-bottom: 1px solid #ddd; }
+        th { background-color: #f0f0f0; color: #1a477a; }
+        .score-box { border: 1px solid #ccc; padding: 10px; margin-bottom: 10px; border-radius: 4px; }
+        .score-line { font-weight: bold; margin-bottom: 5px; }
+        .news-item { margin-bottom: 15px; border-bottom: 1px dashed #ccc; padding-bottom: 10px; }
+        .news-item h3 { margin-top: 0; color: #0077b6; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>NBA Hub 2025-2026 Season</h1>
+        <p>Your source for all things basketball</p>
+    </header>
+    <nav>
+        <a href="#scores">Live Scores</a>
+        <a href="#news">Latest News</a>
+        <a href="#standings">Standings</a>
+        <a href="https://www.nba.com" target="_blank">Official NBA Site</a>
+    </nav>
+    <div class="container">
+        
+        <div id="scores" class="section full-width">
+            <h2>Live Scores (Mon, Nov 17, 2025)</h2>
+            
+            <div class="score-box">
+                <p class="score-line">**Brooklyn Nets** vs **Washington Wizards**</p>
+                <p>Status: **Final**</p>
+                <p>Score: BKN 103 - WAS 88</p>
+            </div>
+            
+            <div class="score-box">
+                <p class="score-line">**Orlando Magic** vs **Houston Rockets**</p>
+                <p>Status: **In Progress (Break)**</p>
+                <p>Score: ORL 55 - HOU 46</p>
+            </div>
+
+            <div class="score-box">
+                <p class="score-line">**Golden State Warriors** vs **New Orleans Pelicans**</p>
+                <p>Status: **In Progress**</p>
+                <p>Score: GSW 53 - NOP 47</p>
+            </div>
+            
+            <div class="score-box">
+                <p class="score-line">**Portland Trail Blazers** vs **Dallas Mavericks**</p>
+                <p>Status: **In Progress**</p>
+                <p>Score: POR 27 - DAL 24</p>
+            </div>
+
+            <div class="score-box">
+                <p class="score-line">**Chicago Bulls** vs **Utah Jazz**</p>
+                <p>Status: **Not Started** (Scheduled for 9:00 AM PST)</p>
+            </div>
+
+            <div class="score-box">
+                <p class="score-line">**Atlanta Hawks** vs **Phoenix Suns**</p>
+                <p>Status: **Not Started** (Scheduled for 9:00 AM PST)</p>
+            </div>
+
+            <p style="font-size: small; margin-top: 15px;">*Times based on a Pacific Standard Time (PST) data feed.*</p>
+        </div>
+
+        <div id="news" class="section">
+            <h2>Latest News 📰</h2>
+            
+            <div class="news-item">
+                <h3>Jokic Matches Season-High in Nuggets Win</h3>
+                <p>Nikola Jokic had 55 points, tying the season-high, along with 12 rebounds as the Denver Nuggets beat the short-handed LA Clippers 130-116 for their sixth straight win.</p>
+            </div>
+            
+            <div class="news-item">
+                <h3>Bradley Beal Out for Season</h3>
+                <p>Clippers guard Bradley Beal will miss the rest of the season with a fractured hip, dealing a major blow to the spiraling team.</p>
+            </div>
+
+            <div class="news-item">
+                <h3>Pelicans Fire Head Coach</h3>
+                <p>The New Orleans Pelicans have fired head coach Willie Green following a 2-10 start to the season.</p>
+            </div>
+        </div>
+        
+        <div id="standings" class="section">
+            <h2>Eastern Conference Standings</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>RK</th>
+                        <th>Team</th>
+                        <th>W</th>
+                        <th>L</th>
+                        <th>W/L %</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>1</td><td>Detroit Pistons (DET)</td><td>11</td><td>2</td><td>.846</td></tr>
+                    <tr><td>2</td><td>New York Knicks (NYK)</td><td>8</td><td>4</td><td>.667</td></tr>
+                    <tr><td>3</td><td>Cleveland Cavaliers (CLE)</td><td>8</td><td>5</td><td>.615</td></tr>
+                    <tr><td>4</td><td>Atlanta Hawks (ATL)</td><td>8</td><td>5</td><td>.615</td></tr>
+                    <tr><td>5</td><td>Philadelphia 76ers (PHI)</td><td>7</td><td>5</td><td>.583</td></tr>
+                </tbody>
+            </table>
+
+            <h2>Western Conference Standings</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>RK</th>
+                        <th>Team</th>
+                        <th>W</th>
+                        <th>L</th>
+                        <th>W/L %</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>1</td><td>Oklahoma City Thunder (OKC)</td><td>12</td><td>1</td><td>.923</td></tr>
+                    <tr><td>2</td><td>Denver Nuggets (DEN)</td><td>9</td><td>2</td><td>.818</td></tr>
+                    <tr><td>3</td><td>San Antonio Spurs (SAS)</td><td>8</td><td>3</td><td>.727</td></tr>
+                    <tr><td>4</td><td>Houston Rockets (HOU)</td><td>8</td><td>3</td><td>.727</td></tr>
+                    <tr><td>5</td><td>Los Angeles Lakers (LAL)</td><td>9</td><td>4</td><td>.692</td></tr>
+                </tbody>
+            </table>
+            <p style="font-size: small; margin-top: 15px;">*Data accurate as of Nov 17, 2025. Full standings for all teams are not shown.*</p>
+        </div>
+        
+    </div>
+    <footer>
+        <p style="text-align: center; padding: 10px; background-color: #1a477a; color: white; margin-top: 20px;">&copy; 2025 NBA Hub Fan Page. Data from various public sources.</p>
+    </footer>
+</body>
+</html>
